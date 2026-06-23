@@ -1,0 +1,39 @@
+SETUP:
+1.) TM4C123GXL microcontroller from Texas Instruments
+2.) 1 LED, 1 HC-SR04, 1 DC motor, 1 L298N motordriver, Breadboard or PCB, 1 9v battery
+3.) Download ARM's Keil µVision 5 IDE software
+
+Keil µVision 5 IDE SETUP:
+1.) Go to "projects" at the top of the main window then select "New µVision Project"
+2.) On the left of the screen you'll see a file directory -> expand the "Target 1" folder -> right click "source group" folder -> click on "Add Existing to source group"
+3.) Find my SoundMotor.c program file you've downloaded to intergrate into the compiler
+4.) Open "Options for Target" window -> then go to the "Device" tab -> in the search bar type "TM4C123GH6PM" -> inside the box below the search click on "TM4C123GH6PM"
+5.) On the same window go to tab "Debug" -> go to the top right most drop down box next to the "settings" button -> expand it and click on "Stellaris ICDI"
+6.) Click "Ok" at the bottom of the window to save the configurations
+7.) Go to "Manage-Run Time Environment", it is the green diamond icon -> expand "CMSIS" tab then select the "core" box -> expand "Device" tab then select the startup box
+8.) Click "OK" at the bottom of the "Manage-Run Time Environment"
+
+How To Flash C program into TM4C123GXL:
+1.) Use the provided serial USB cable from the TIVA box and connect the USB type B into the Computer then the micro USB to the TM4C123GXL
+2.) CTRL + S or save my c program on the IDE
+3.) hit F7 key or click on bulid (MAKE SURE THERE ARE ZERO ERRORS AFTER COMPILING) -> hit F8 key or click download to flash program into the TM4C123GXL
+
+HARDWARE SETUP:
+NOTE: I will provide a electrical schmatic image in this repository
+1.) Hit the rest button on the TM4C123GXL controller after flashing the program into it -> disconnect the serial USB from the TM4C123GXL
+2.) Follow the PIN connections on my c program comments (lines 18-25)
+3.) On the L298N motordriver there are two pins called OUT1 & OUT2, you can find pin labels underneath the motordriver -> OUT 1 & OUT 2 will connect to the DC motor
+(OUT1 and OUT2 should connect to their own termnials on the DC motor, do not connect them into one port, FOR THOSE WHO NEVER USE DC MOTORS BEFORE)
+4.) follow my electrical schematic on how to physically connect everything through power for each component in this project (TM4C123GXL, HC-SR04, and L298N)
+5.) Once you connected everything properly, hook up the 9 volt battery to power up the entire embedded system to run it.
+
+WHAT DOES IT DO?
+It is a simple system that will activate the motor when an objects appoarches the HC-SR04 sensor 3 inches in front of it, and also light up the LED to indicate activation
+
+PURPOSE?
+Teach people how to use embedded c and understand how embedded systems work using a intermediate system example
+
+Like always feel free to add more to the system or modify it to your liking!
+
+
+
