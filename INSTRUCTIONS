@@ -1,6 +1,6 @@
 SETUP:
 1.) TM4C123GXL microcontroller from Texas Instruments
-2.) 1 LED, 1 HC-SR04, 1 DC motor, 1 L298N motordriver, Breadboard or PCB, 1 9v battery
+2.) (1) LED, (1) HC-SR04, (1) DC motor, (1) L298N motordriver, Breadboard or PCB, (1) 9v battery, (1) 1k Ohm resistor
 3.) Download ARM's Keil µVision 5 IDE software
 
 Keil µVision 5 IDE SETUP:
